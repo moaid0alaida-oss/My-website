@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="ar">
+<head>
+<meta charset="UTF-8">
+<title>بحث عن HTML - الوحدة الرابعة</title>
+<style>
+body {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+  background-color: #f2f2f2;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #4CAF50;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 8px;
+}
+
+h1 {
+  color: #0a0a0a;
+}
+
+section {
+  background-color: white;
+  padding: 20px;
+  margin-top: 15px;
+  border-radius: 8px;
+  box-shadow: 0px 0px 10px rgba(0,0,0,0.1);
+}
+
+ul {
+  list-style-type: disc;
+  padding-left: 20px;
+}
+
+li {
+  margin-bottom: 5px;
+}
+
+form {
+  margin-top: 15px;
+  display: flex;
+  flex-direction: column;
+  max-width: 400px;
+}
+
+input, button {
+  padding: 10px;
+  margin-bottom: 10px;
+  font-size: 16px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+button {
+  background-color: #4CAF50;
+  color: white;
+  cursor: pointer;
+  border: none;
+}
+
+button:hover {
+  background-color: #45a049;
+}
+
+.tag-list li {
+  color: #3333ff;
+  font-weight: bold;
+}
+
+#student-info {
+  position: fixed;
+  bottom: 10px;
+  right: 10px;
+  background-color: #4CAF50;
+  color: white;
+  padding: 8px 12px;
+  border-radius: 5px;
+  font-weight: bold;
+  font-size: 14px;
+  box-shadow: 0px 0px 5px rgba(0,0,0,0.2);
+}
+</style>
+</head>
+<body>
+
+<header>
+  <h2>بحث عن HTML - الوحدة الرابعة</h2>
+  <div id="clock"></div>
+</header>
+
+<section>
+<h1>مقدمة</h1>
+<p>تُعد لغة HTML الأساس في إنشاء صفحات الويب، إذ تُستخدم لبناء هيكل الموقع وتنسيق المحتوى من نصوص وصور وروابط.  
+وتتميز ببساطتها وسهولة تعلمها، لذلك تُعد مناسبة لطلاب المرحلة الثانوية لتعلم مهارات بناء المواقع.</p>
+</section>
+
+<section>
+<h3>أولاً: ما هي HTML؟</h3>
+<p>HTML اختصار لـ <b>HyperText Markup Language</b>  
+وهي لغة وصفية تستخدم <b>وسوم (Tags)</b> لتحديد مكوّنات صفحة الويب مثل العنوان والفقرات والصور والروابط والجداول.</p>
+</section>
+
+<section>
+<h3>ثانياً: مكونات صفحة HTML الأساسية</h3>
+<ul>
+  <li>وسم HTML: <code>&lt;html&gt;&lt;/html&gt;</code></li>
+  <li>وسم HEAD: <code>&lt;head&gt;&lt;title&gt;عنوان الصفحة&lt;/title&gt;&lt;/head&gt;</code></li>
+  <li>وسم BODY: <code>&lt;body&gt;المحتوى هنا&lt;/body&gt;</code></li>
+</ul>
+</section>
+
+<section>
+<h3>ثالثاً: أهم وسوم HTML في الوحدة الرابعة</h3>
+<ul class="tag-list">
+  <li>&lt; title  &gt; عنوان الصفحة</li>
+  <li>&lt;h1&gt; – &lt;h6&gt; العناوين</li>
+  <li>&lt;p&gt; الفقرات</li>
+  <li>&lt;img src="photo.jpg"&gt; إضافة صورة</li>
+  <li>&lt;a href="link"&gt; إضافة رابط</li>
+  <li>&lt;b&gt; خط غليظ</li>
+  <li>&lt;i&gt; خط مائل</li>
+  <li>&lt;u&gt; خط تحت السطر</li>
+  <li>&lt;hr&gt; خط أفقي</li>
+</ul>
+</section>
+
+<section>
+<h3>رابعاً: نموذج صفحة ويب كاملة - <span style="color:#ff6600;">شاركنا بوسوم جديدة</span></h3>
+
+<form id="form">
+  <input id="name" type="text" placeholder="اكتب اسمك" required>
+  <input id="grade" type="text" placeholder="الصف" required>
+  <input id="subject" type="text" placeholder="الوسم" required>
+  <button type="submit">إرسال البيانات</button>
+</form>
+</section>
+ <section style="
+  background-color: white;
+  padding: 20px;
+  margin-top: 15px;
+  border-radius: 8px;
+  box-shadow: 0px 0px 10px rgba(0,0,0,0.1);
+  text-align: center;
+">
+
+<h3>رابط منصة مدرستي</h3>
+
+<a href="https://schools.madrasati.sa/" target="_blank" style="text-decoration:none; color:black;">
+  <div style="
+    display: inline-block;
+    padding: 15px;
+    border: 2px solid #4CAF50;
+    border-radius: 10px;
+    width: 200px;
+    cursor: pointer;
+  ">
+    <img src="https://cdn-icons-png.flaticon.com/512/3135/3135810.png" 
+         alt="منصة مدرستي" 
+         style="width: 100px; margin-bottom: 10px;">
+    <h4>اضغط هنا للانتقال إلى منصة مدرستي</h4>
+  </div>
+</a>
+
+</section>
+
+<div id="student-info">إعداد الطالب: مؤيد عبدالله الأيداء</div>
+
+<script type="module">
+import { initializeApp } 
+from "https://www.gstatic.com/firebasejs/10.7.1/firebase-app.js";
+import { getFirestore, collection, addDoc } 
+from "https://www.gstatic.com/firebasejs/10.7.1/firebase-firestore.js";
+
+const firebaseConfig = {
+  apiKey: "AIzaSyB4a44bz_8EV0Ff_ytkgEEdoeRgBn1vNg8",
+  authDomain: "mywebsite-a9c0e.firebaseapp.com",
+  projectId: "mywebsite-a9c0e",
+  storageBucket: "mywebsite-a9c0e.firebasestorage.app",
+  messagingSenderId: "579936180746",
+  appId: "1:579936180746:web:b8ae94f7a3fece6bffddf3"
+};
+
+const app = initializeApp(firebaseConfig);
+const db = getFirestore(app);
+
+document.getElementById("form").addEventListener("submit", async (e) => {
+  e.preventDefault();
+  const name = document.getElementById("name").value;
+  const grade = document.getElementById("grade").value;
+  const subject = document.getElementById("subject").value;
+
+  await addDoc(collection(db, "students"), {
+    name, grade, subject, created_at: new Date()
+  });
+
+  alert("تم الأرسال يعطيك العافيه");
+  document.getElementById("form").reset();
+});
+
+// دالة الساعة
+function updateClock() {
+  const now = new Date();
+  const time = now.toLocaleTimeString();
+  document.getElementById("clock").textContent = time;
+}
+
+setInterval(updateClock, 1000);
+updateClock();
+</script>
+
+</body>
+</html>
